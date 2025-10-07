@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title> tugas web</title>
+        <link rel="stylesheet" href="style.css">
+        
+        <style>
+            .page {
+                display: none;
+                padding: 2rem;
+            }
+            .page.active {
+                display: block;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <nav>
+            <ul>
+                <li><a href="#" class="active" data-page="home"> Home</a></li>
+                <li><a href="#" data-page="gallery"> Gallery </a></li>
+                <li><a href="#" data-page="contact"> Contact </a></li>
+            </ul>
+        </nav>
+        <div id="home" class="page active">
+            <img src="https://cdn-useast1.kapwing.com/static/templates/scared-cat-meme-template-full-400dbb6d.webp" width="400px">
+            <h1>Apa itu Fotografi?</h1>
+            <p>Fotografi adalah seni, aktivitas, dan proses merekam gambar dengan cahaya menggunakan perangkat kamera,
+                baik digital maupun analog, untuk menghasilkan karya seni, mengabadikan momen, atau menyampaikan pesan visual</p>
+            <p>Cahaya adalah elemen terpenting dalam fotografi, yang digunakan untuk "melukis" objek atau 
+                menciptakan gambar pada media yang peka terhadap cahaya. </p>
+                <p> Kamera adalah alat utama untuk memfokuskan cahaya tersebut agar dapat membakar medium penangkapan cahaya, seperti film pada kamera analog atau sensor pada kamera digital. </p>
+                <p>Segitiga exposure adalah konsep dasar dalam fotografi yang terdiri dari tiga elemen yang saling berkaitan: apertur, kecepatan rana (shutter speed), dan ISO. Ketiganya bekerja sama untuk mengontrol jumlah cahaya yang masuk ke sensor kamera,
+                    menentukan kecerahan atau kegelapan foto, dan mempengaruhi elemen visual lainnya seperti kedalaman bidang dan noise. </p>
+                <p>1. Apertur (Diafragma)
+                    : Mengatur seberapa besar bukaan lensa sehingga menentukan jumlah cahaya yang masuk ke dalam kamera.
+                Bukaan besar (angka f/ kecil) menghasilkan banyak cahaya dan efek bokeh atau kedalaman bidang sempit, sedangkan bukaan kecil (angka f/ besar) menghasilkan lebih sedikit cahaya dan kedalaman bidang luas.  </p>
+                <p>2. Kecepatan Rana (Shutter Speed)
+                    : Mengatur lamanya waktu jendela sensor kamera terbuka saat menangkap cahaya. 
+                Kecepatan rana yang lebih lambat (lebih lama terbuka) menangkap lebih banyak cahaya dan dapat menghasilkan efek gerakan blur, sementara kecepatan rana yang lebih cepat (lebih pendek) menangkap lebih sedikit cahaya dan membekukan gerakan. </p>
+                <p>3. ISO 
+                    : Menunjukkan sensitivitas sensor kamera terhadap cahaya. Nilai ISO yang lebih rendah menghasilkan gambar yang lebih gelap, sedangkan nilai ISO yang lebih tinggi meningkatkan sensitivitas,
+                    membuat gambar lebih terang. Namun, ISO yang terlalu tinggi dapat menyebabkan noise atau bintik-bintik pada foto.  </p>
+                <p>Ketiga elemen ini saling memengaruhi. Jika Anda mengubah salah satu elemen, Anda perlu menyesuaikan salah satu elemen lainnya agar eksposur tetap seimbang dan menghasilkan foto yang terekspos dengan benar. Menguasai segitiga exposure memungkinkan fotografer untuk mendapatkan kontrol penuh atas hasil foto, keluar dari mode otomatis kamera, 
+                    dan menciptakan gambar sesuai gaya pribadi.</p>
+                <p>Untuk penjelasan lebih lanjut lihat tabel di bawah ini</p>
+                <br>
+            <table style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; color: #333;">
+            <tr>
+                <th>Photography stops</th>
+                <th>Apperture(F-stop)</th>
+                <th>Shutter Speed</th>
+                <th>ISO</th>
+                
+                
+            </tr>
+            <tr>
+                <th>1</th>
+                <th>32</th>
+                <th>1/4000</th>
+                <th>50</th>
+            </tr>
+            <tr>
+                <th>2</th>
+                <th>22</th>
+                <th>1/2000</th>
+                <th>100</th>
+            </tr>
+            <tr>
+                <th>3</th>
+                <th>16</th>
+                <th>1/1000</th>
+                <th>200</th>
+            </tr>
+            <tr>
+                <th>4</th>
+                <th>11</th>
+                <th>1/500</th>
+                <th>400</th>
+            </tr>
+            <tr>
+                <th>5</th>
+                <th>8</th>
+                <th>1/250</th>
+                <th>800</th>
+            </tr>
+            
+            </table>
+        </div>
+        <div id="gallery" class="page">
+            <h2> Fotografi</h2>
+            <p> ini adalah </p>
+            <p> Kumpulan berbagai foto dari fotografer di seluruh dunia</p>
+            <div class="image-container">
+                <div class="image-box">
+                    <img src="https://tecothermalenergy.com/core/jquery/plugins/image-resize/sample1.jpg" alt="gambar Contoh">
+                </div>
+                <div class="image-box">
+                    <img src="https://images.all-free-download.com/images/thumbjpg/nature_picture_elegant_bokeh_ladybug_petal_closeup_6930239.jpg" alt="gambar Contoh 1">
+                </div>
+                <div class="image-box">
+                    <img src="https://feature-policy-demos.appspot.com/img/emilio.bmp" alt="gambar Contoh 2">
+                </div>
+            </div>
+        </div>
+        <div id="contact" class="page">
+            <h1> Contact </h1>
+            <img src="data:image/png;base64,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" width="100px">
+            <h2> Untuk pertanyaan lebih lanjut</h2>
+            <h2> TegarMaulanaAkbar...... </h2>
+            <h2> UBPKarawang IF24B</h2>
+        </div>
+        <script>
+        const links = document.querySelectorAll('nav ul li a');
+        const pages = document.querySelectorAll('.page');
+
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                links.forEach(link => link.classList.remove('active'));
+                this.classList.add('active');
+                pages.forEach(page => page.classList.remove('active'));
+                const pageId = this.getAttribute('data-page');
+                document.getElementById(pageId).classList.add('active');
+            });
+        });
+        </script>
+    </body>
+    <footer>
+        <p>all images are for homework only not for commercial use</p>
+        <p><b>THANKYOU</b></p>
+    </footer>
+</html>
